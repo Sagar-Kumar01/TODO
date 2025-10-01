@@ -1,0 +1,88 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+#container{
+    width: 100vw;
+    height: 100vh;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(./backgroundtodo.jpg);
+    background-size: cover;
+}
+#addnew{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#addbtn{
+    height: 35px;
+    width: 100px;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: gold;
+    color: black;
+    font-size: 24px;
+    font-weight: bolder;
+}
+#addbtn:hover{
+    height: 40px;
+    width: 120px;
+}
+#inputfield{
+    width: 300px;
+    height: 35px;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+#shownew{
+    width: 400px;
+    height: 500px;
+    margin-top: 30px;
+    border: solid 2px black;
+    border-radius: 15px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;      
+  padding: 8px 12px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+}
+
+
+.card p {
+  margin: 0;
+  font-size: 16px;
+  flex: 1;
+  overflow: scroll;
+  scrollbar-width: none;
+}
+
+
+.delete-btn {
+  background-color: crimson;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
